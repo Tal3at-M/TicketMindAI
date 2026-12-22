@@ -15,7 +15,8 @@ TicketMind AI analyzes a customer support message, predicts its primary intent a
 
 ### Ticket Classification Interface
 
-![Ticket Classification Interface](screenshots/ticketmind-ai.png)
+<img width="1852" height="1414" alt="ticketmind-ai" src="https://github.com/user-attachments/assets/0873ccc4-4244-4277-96b4-61c7363df789" />
+
 
 ### API Documentation
 
